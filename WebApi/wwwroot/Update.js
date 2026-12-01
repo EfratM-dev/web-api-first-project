@@ -2,13 +2,11 @@
 const email = document.querySelector("#email");
 const firstName = document.querySelector("#firstName");
 const lastName =  document.querySelector("#lastName");
-const password =  document.querySelector("#password");
 
 const data = JSON.parse(sessionStorage.getItem("currentUser"));
 email.value = data.email;
 firstName.value = data.firstName;
 lastName.value = data.lastName;
-password.value = data.password;
 
 
 const update = async () => {
@@ -18,7 +16,10 @@ const update = async () => {
             firstName: document.querySelector("#firstName").value,
             lastName: document.querySelector("#lastName").value,
             password: document.querySelector("#password").value,
-            id : data.id,
+            id: data.id,
+        }
+        if (putData.password == '') {
+            throw ("enter password");
         }
         const response = await fetch("api/Users/" + data.id, {
             method: 'PUT',
@@ -30,7 +31,7 @@ const update = async () => {
         if (response.ok)
             alert("user wes successfully updated");
         else
-            throw ("try again");
+            throw (await response.text());
     }
 
     catch (e) {

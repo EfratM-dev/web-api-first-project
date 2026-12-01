@@ -33,7 +33,6 @@ const signIn = async () => {
     try {
         await (checkPass());
         const progress = document.querySelector("#passwordProgress").value;
-
         if (progress < 3) {
              throw ("not a strong password");
         }
@@ -55,11 +54,8 @@ const signIn = async () => {
 
         if (response.ok)
             alert("user wes successfully added");
-        else/////???????????????????????????????????????
-        {
-            const e = await response.json();
-            throw (e);
-        }
+        else
+            throw (await response.text());
             
     }
     catch (e) {

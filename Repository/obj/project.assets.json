@@ -1791,11 +1791,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj",
+      "projectUniqueName": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj",
       "projectName": "Repository",
-      "projectPath": "E:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj",
+      "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj",
       "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "E:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\obj\\",
+      "outputPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1818,8 +1818,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "E:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj": {
-              "projectPath": "E:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj"
+            "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj": {
+              "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj"
             }
           }
         }

@@ -10,44 +10,19 @@ namespace WebApi.Controllers
     [ApiController]
     public class PasswordsController : ControllerBase
     {
-        IPasswordService passwordService;
+        IPasswordsService passwordsService;
         IConfiguration configuration;
-        public PasswordsController(IPasswordService passwordService, IConfiguration configuration)
+        public PasswordsController(IPasswordsService passwordsService, IConfiguration configuration)
         {
-            this.passwordService = passwordService;
+            this.passwordsService = passwordsService;
             this.configuration = configuration;
-        }
-        // GET: api/<PasswordController>
-        [HttpGet]
-        public IEnumerable<string> Get()
-        {
-            return new string[] { "value1", "value2" };
-        }
-
-        // GET api/<PasswordController>/5
-        [HttpGet("{id}")]
-        public string Get(int id)
-        {
-            return "value";
         }
 
         // POST api/<PasswordController>
         [HttpPost]
-        public int Post([FromBody] string password)
+        public ActionResult<int> Post([FromBody] string password)
         {
-            return passwordService.Post(password);        
-        }
-
-        // PUT api/<PasswordController>/5
-        [HttpPut("{id}")]
-        public void Put(int id, [FromBody] string value)
-        {
-        }
-
-        // DELETE api/<PasswordController>/5
-        [HttpDelete("{id}")]
-        public void Delete(int id)
-        {
+            return Ok(passwordsService.Post(password));        
         }
     }
 }

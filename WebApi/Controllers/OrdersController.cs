@@ -1,7 +1,8 @@
-﻿using Entities;
+﻿using AutoMapper;
+using Entities;
 using Microsoft.AspNetCore.Mvc;
-using Repository;
 using Services;
+using DTOs;
 
 // For more information on enabling Web API for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 
@@ -11,36 +12,31 @@ namespace WebApi.Controllers
     [ApiController]
     public class OrdersController : ControllerBase
     {
-        IOrderService orderService;
-        IProductService productsService;
-
-
-        public OrdersController(IOrderService orderService, IProductService productsService)
+        IOrdersService ordersService;
+        IProductsService productsService;
+        IMapper mapper;
+        public OrdersController(IOrdersService ordersService, IProductsService productsService,IMapper mapper)
         {
-            this.orderService = orderService;
+            this.ordersService = ordersService;
             this.productsService = productsService;
-        }
-        // GET: api/<OrdersController>
-        [HttpGet]
-        public IEnumerable<string> Get()
-        {
-            return new string[] { "value1", "value2" };
+            this.mapper = mapper;
         }
 
         // GET api/<OrdersController>/5
         [HttpGet("{id}")]
-        public async Task<ActionResult<Order>> Get(int id)
+        public async Task<ActionResult<ToOrderDTO>> Get(int id)
         {
-            if (orderService.GetById(id) != null)
+            Order order = await ordersService.GetById(id);
+            if (order != null)
             {
-                return await orderService.GetById(id);
+                return Ok(mapper.Map<ToOrderDTO>(order));
             }
             return NoContent();
         }
 
         // POST api/<OrdersController>
         [HttpPost]
-        public async Task<ActionResult<Order>> Post([FromBody] Order order)
+        public async Task<ActionResult<ToOrderDTO>> Post([FromBody] FromOrderDTO orderDTO)
         {
             //decimal orderSum = 0;
 
@@ -49,20 +45,10 @@ namespace WebApi.Controllers
             //    orderSum += orderItem.Quantity * (await productsService.GetById(orderItem.ProductId)).Price;
             //}
             //order.OrderSum = orderSum;
-            order = await orderService.Post(order);
-            return CreatedAtAction(nameof(Get), new { Id = order.Id }, order);
+            Order order = await ordersService.Post(mapper.Map<Order>(orderDTO));
+            Order fullOrder = await ordersService.GetById(order.Id);
+            return CreatedAtAction(nameof(Get), new { Id = fullOrder.Id }, mapper.Map<ToOrderDTO>(fullOrder));
         }
 
-        // PUT api/<OrdersController>/5
-        [HttpPut("{id}")]
-        public void Put(int id, [FromBody] string value)
-        {
-        }
-
-        // DELETE api/<OrdersController>/5
-        [HttpDelete("{id}")]
-        public void Delete(int id)
-        {
-        }
     }
 }

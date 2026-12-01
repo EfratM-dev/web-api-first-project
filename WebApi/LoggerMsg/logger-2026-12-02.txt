@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-02 00:09:57.4426","level":"Info","message":"User 1 logged in successfully","logger":"WebApi.Controllers.UsersController"}
+{"timestamp":"2026-12-02 00:14:18.0254","level":"Info","message":"User 1 logged in successfully","logger":"WebApi.Controllers.UsersController"}

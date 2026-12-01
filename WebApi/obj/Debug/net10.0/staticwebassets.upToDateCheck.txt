@@ -1,7 +1,7 @@
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Home.html
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Home.js
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Update.html
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Update.js
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Home.html
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Home.js
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Update.html
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\wwwroot\Update.js
 wwwroot\Home.html
 wwwroot\Home.js
 wwwroot\Update.html
