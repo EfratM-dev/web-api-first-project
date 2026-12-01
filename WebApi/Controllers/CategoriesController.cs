@@ -26,6 +26,7 @@ namespace WebApi.Controllers
 
         // GET api/<CategoriesController>/5
         [HttpGet("{id}")]
+        //The assignment asks all functions to use async/await: return Task<string> and mark the method async
         public string Get(int id)
         {
             return "value";
@@ -33,18 +34,21 @@ namespace WebApi.Controllers
 
         // POST api/<CategoriesController>
         [HttpPost]
+        //The assignment asks all functions to use async/await: return Task and mark the method async
         public void Post([FromBody] string value)
         {
         }
 
         // PUT api/<CategoriesController>/5
         [HttpPut("{id}")]
+        //The assignment asks all functions to use async/await: return Task and mark the method async
         public void Put(int id, [FromBody] string value)
         {
         }
 
         // DELETE api/<CategoriesController>/5
         [HttpDelete("{id}")]
+        //The assignment asks all functions to use async/await: return Task and mark the method async
         public void Delete(int id)
         {
         }

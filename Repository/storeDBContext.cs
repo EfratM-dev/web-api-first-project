@@ -7,6 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Repository;
 
+//Is storeDBContext a logical name for this DbContext? Name it after the app's domain, for example StoreContext
 public partial class storeDBContext : DbContext
 {
     public storeDBContext()
