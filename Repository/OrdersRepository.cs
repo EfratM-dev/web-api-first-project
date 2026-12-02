@@ -14,17 +14,12 @@ namespace Repository
         }
         public async Task<Order> GetById(int id)
         {
-            Order order = await context.Orders.FindAsync(id);
-            foreach (OrderItem oi in order.OrderItems)
-            {
-                oi.Product = await productsRepository.GetById(oi.ProductId);
-            }
-            //context.Orders.Include(order => order.OrderItems).ThenInclude(orderItem => orderItem.Product);
-            return order;
+            return await context.Orders.FindAsync(id);
         }
         public async Task<Order> Post(Order order)
         {
             await context.Orders.AddAsync(order);
+            await context.Orders.Include(o => o.OrderItems).ThenInclude(oi => oi.Product).FirstOrDefaultAsync();
             await context.SaveChangesAsync();
             return order;
         }

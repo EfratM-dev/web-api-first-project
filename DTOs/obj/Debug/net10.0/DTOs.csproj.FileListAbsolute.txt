@@ -23,3 +23,15 @@ F:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.dll
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\refint\DTOs.dll
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.pdb
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\ref\DTOs.dll
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.deps.json
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.dll
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.pdb
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.GeneratedMSBuildEditorConfig.editorconfig
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.AssemblyInfoInputs.cache
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.AssemblyInfo.cs
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.csproj.CoreCompileInputs.cache
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.sourcelink.json
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.dll
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\refint\DTOs.dll
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.pdb
+E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\ref\DTOs.dll

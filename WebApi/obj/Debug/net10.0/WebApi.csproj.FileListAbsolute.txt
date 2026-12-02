@@ -760,8 +760,6 @@ D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\WebApi.g
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\ref\WebApi.dll
 E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
 E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\rn9dbvcspw-{0}-wshpx0lkxe-wshpx0lkxe.gz
-E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\zi27k0hpas-{0}-u3ogkp7a96-u3ogkp7a96.gz
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\rn9dbvcspw-{0}-vkfjbeh625-vkfjbeh625.gz
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\AutoMapper.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
@@ -775,3 +773,9 @@ F:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\DTOs.pdb
 F:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\rn9dbvcspw-{0}-vkfjbeh625-vkfjbeh625.gz
 F:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\zi27k0hpas-{0}-g5qxj5pcwb-g5qxj5pcwb.gz
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\zi27k0hpas-{0}-4em3y0j4nv-4em3y0j4nv.gz
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\AutoMapper.dll
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\DTOs.dll
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\DTOs.pdb
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\rn9dbvcspw-{0}-vkfjbeh625-vkfjbeh625.gz
+E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\zi27k0hpas-{0}-4em3y0j4nv-4em3y0j4nv.gz

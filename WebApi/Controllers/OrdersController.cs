@@ -46,8 +46,7 @@ namespace WebApi.Controllers
             //}
             //order.OrderSum = orderSum;
             Order order = await ordersService.Post(mapper.Map<Order>(orderDTO));
-            Order fullOrder = await ordersService.GetById(order.Id);
-            return CreatedAtAction(nameof(Get), new { Id = fullOrder.Id }, mapper.Map<ToOrderDTO>(fullOrder));
+            return CreatedAtAction(nameof(Get), new { Id = order.Id }, mapper.Map<ToOrderDTO>(order));
         }
 
     }
