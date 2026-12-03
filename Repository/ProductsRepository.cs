@@ -10,6 +10,7 @@ namespace Repository
         {
                 this.dbContext = storeDBContext;
         }
+        //The assignment asks for a product search with LINQ: filter by description, minimum and maximum price and category ids, page with Skip and Take, and return the total count with CountAsync
         public async Task<IEnumerable<Product>> Get(string? name, int? maxPrice, int? minPrice, string? description ,int?[] categoryIds)
         {
              return await dbContext.Products.Where(product =>
