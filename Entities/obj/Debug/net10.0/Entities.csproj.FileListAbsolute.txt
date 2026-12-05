@@ -37,4 +37,3 @@ D:\API\אסתי בוחבוט ואפרת מדן\Entities\obj\Debug\net10.0\Entiti
 D:\API\אסתי בוחבוט ואפרת מדן\Entities\obj\Debug\net10.0\refint\Entities.dll
 D:\API\אסתי בוחבוט ואפרת מדן\Entities\obj\Debug\net10.0\Entities.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\Entities\obj\Debug\net10.0\ref\Entities.dll
-D:\API\אסתי בוחבוט ואפרת מדן\Entities\obj\Debug\net10.0\Entities.csproj.Up2Date

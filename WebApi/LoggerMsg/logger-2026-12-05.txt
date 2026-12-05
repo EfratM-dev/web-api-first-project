@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-05 23:13:21.9776","level":"Warn","message":"Failed to determine the https port for redirect.","logger":"Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware"}
+{"timestamp":"2026-12-05 23:13:23.8447","level":"Warn","message":"The query uses the 'First'/'FirstOrDefault' operator without 'OrderBy' and filter operators. This may lead to unpredictable results.","logger":"Microsoft.EntityFrameworkCore.Query"}

@@ -1,1 +1,3 @@
 .vs/
+# Data API builder local connection string
+.env

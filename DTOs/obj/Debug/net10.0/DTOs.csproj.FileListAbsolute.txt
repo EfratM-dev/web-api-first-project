@@ -10,7 +10,6 @@ D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.dll
 D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\refint\DTOs.dll
 D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\ref\DTOs.dll
-D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.csproj.Up2Date
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.deps.json
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.dll
 F:\API\אסתי בוחבוט ואפרת מדן\DTOs\bin\Debug\net10.0\DTOs.pdb
