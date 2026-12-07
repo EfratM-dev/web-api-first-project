@@ -4,16 +4,23 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-ASP.NET Core Web API (.NET 10) for a simple store: users, products, categories and orders, backed by SQL Server through EF Core. A small static front end (plain HTML/JS) is served from `WebApi/wwwroot`. There is no test project.
+ASP.NET Core Web API (.NET 10) for a simple store: users, products, categories and orders, backed by SQL Server through EF Core. A small static front end (plain HTML/JS) is served from `WebApi/wwwroot`. Unit tests live in `WebApi.Tests` (xUnit + Moq).
 
 ## Commands
 
 ```bash
 dotnet build WebApi.slnx                                   # build the whole solution
 dotnet run --project WebApi                                # run (launch profile "http" → http://localhost:5245, env Development)
-dotnet run --project WebApi --environment Home             # run against the Home DB connection string
-dotnet run --project WebApi --environment School           # run against the School DB connection string
+dotnet run --project WebApi --no-launch-profile -e ASPNETCORE_ENVIRONMENT=Home     # run against the Home DB (http://localhost:5000)
+dotnet run --project WebApi --no-launch-profile -e ASPNETCORE_ENVIRONMENT=School   # run against the School DB (http://localhost:5000)
+dotnet test WebApi.slnx                                    # run all tests
+dotnet test WebApi.Tests --filter "FullyQualifiedName~UsersControllerTests"                  # one test class
+dotnet test WebApi.Tests --filter "FullyQualifiedName~UsersControllerTests.Post_WeakPassword" # one test
+dotnet test WebApi.Tests --filter "Category!=Integration"                                     # fast tests only, no database
+dotnet test WebApi.Tests --filter "Category=Integration"                                      # SQL Server integration tests only
 ```
+
+Tests in `WebApi.Tests/Controllers` and `WebApi.Tests/Services` use mocked dependencies (including a mocked `IMapper`), so they need no database. Repository tests come in two kinds: `Repositories/Unit` uses the EF Core InMemory provider, and `Repositories/Integration` (`[Trait("Category", "Integration")]`) runs against a real SQL Server database `storeDB_Tests` that the fixture creates from `storeDBContext` and deletes afterwards. Each integration test runs in an uncommitted transaction, so its data is rolled back. The server defaults to the Home server; set the `TEST_SQL_SERVER` environment variable to use another one. All tests assert the current behavior (e.g. 204 for not found), so a deliberate behavior change means updating the matching test.
 
 Swagger UI is at `/swagger` and the OpenAPI doc at `/openapi/v1.json`, enabled only in the `Development`, `Home` and `School` environments. `WebApi/WebApi.http` holds sample requests.
 

@@ -16,14 +16,14 @@ namespace WebApi.Controllers
         private IUsersService usersService;
         IConfiguration configuration;
         ILogger<UsersController> logger;
-        static IPasswordsService passwordsService;
+        IPasswordsService passwordsService;
         IMapper mapper;
-        public UsersController(IUsersService usersService, IConfiguration configuration, ILogger<UsersController> logger, IMapper mapper)
+        public UsersController(IUsersService usersService, IConfiguration configuration, ILogger<UsersController> logger, IMapper mapper, IPasswordsService passwordsService)
         {
             this.usersService = usersService;
             this.configuration = configuration;
             this.logger = logger;
-            passwordsService = new PasswordsService();
+            this.passwordsService = passwordsService;
             this.mapper = mapper;
         }
 
