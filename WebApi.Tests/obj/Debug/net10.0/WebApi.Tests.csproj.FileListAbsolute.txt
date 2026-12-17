@@ -1,7 +1,5 @@
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\.msCoverageSourceRootsMapping_WebApi.Tests
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\CoverletSourceRootsMapping_WebApi.Tests
-D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\testhost.dll
-D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\xunit.abstractions.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.deps.json
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.runtimeconfig.json
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\appsettings.Development.json
@@ -13,6 +11,8 @@ D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\We
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.staticwebassets.endpoints.json
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.exe
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\testhost.exe
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\testhost.dll
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\xunit.abstractions.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\xunit.runner.visualstudio.testadapter.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\nlog.config
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.Tests.deps.json
@@ -52,6 +52,7 @@ D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Mi
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Microsoft.TestPlatform.Utilities.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Microsoft.VisualStudio.TestPlatform.Common.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Moq.dll
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Moq.EntityFrameworkCore.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Newtonsoft.Json.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\NLog.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\NLog.Extensions.Logging.dll
@@ -162,11 +163,11 @@ D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\En
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Repository.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Services.dll
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.dll
-D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.pdb
-D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\DTOs.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Entities.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Repository.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Services.pdb
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\WebApi.pdb
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\DTOs.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\WebApi.Tests.csproj.AssemblyReference.cache
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\WebApi.Tests.GeneratedMSBuildEditorConfig.editorconfig
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\WebApi.Tests.AssemblyInfoInputs.cache
@@ -179,4 +180,3 @@ D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\re
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\WebApi.Tests.pdb
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\WebApi.Tests.genruntimeconfig.cache
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\obj\Debug\net10.0\ref\WebApi.Tests.dll
-D:\API\אסתי בוחבוט ואפרת מדן\WebApi.Tests\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll

@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-17 21:59:22.7777","level":"Warn","message":"Failed to determine the https port for redirect.","logger":"Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware"}
+{"timestamp":"2026-12-17 22:01:59.4228","level":"Warn","message":"Failed to determine the https port for redirect.","logger":"Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware"}

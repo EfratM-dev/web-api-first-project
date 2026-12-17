@@ -1437,6 +1437,15 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
+              "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj"
+              },
+              "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj": {
+                "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj"
+              },
+              "D:\\API\\אסתי בוחבוט ואפרת מדן\\Services\\Services.csproj": {
+                "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Services\\Services.csproj"
+              },
               "D:\\API\\אסתי בוחבוט ואפרת מדן\\WebApi\\WebApi.csproj": {
                 "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\WebApi\\WebApi.csproj"
               }
@@ -1460,10 +1469,6 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
-            "Microsoft.EntityFrameworkCore.InMemory": {
-              "target": "Package",
-              "version": "[10.0.15, )"
-            },
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
               "version": "[17.14.1, )"
@@ -1471,6 +1476,10 @@
             "Moq": {
               "target": "Package",
               "version": "[4.21.0, )"
+            },
+            "Moq.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.0.2, )"
             },
             "coverlet.collector": {
               "target": "Package",

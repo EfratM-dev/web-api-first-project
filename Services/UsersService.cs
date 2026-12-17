@@ -16,6 +16,7 @@ namespace Services
         {
             return await usersRepository.GetById(id);
         }
+        
         public async Task<User> Post(User user)
         {
             bool emailExist = await usersRepository.IsEmailExist(user.Email);

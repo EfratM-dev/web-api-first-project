@@ -11,9 +11,9 @@ namespace Services
         {
             this.productsRepository = productsRepository;
         }
-        public async Task<IEnumerable<Product>> Get(string? name, int? maxPrice, int? minPrice, string? desc, int?[] categoryIds)
+        public async Task<IEnumerable<Product>> Get(string? name, int? minPrice, int? maxPrice, string? desc, int?[] categoryIds)
         {
-            return await productsRepository.Get(name, maxPrice, minPrice, desc, categoryIds);
+            return await productsRepository.Get(name, minPrice, maxPrice, desc, categoryIds);
         }
 
         public async Task<Product> GetById(int id)

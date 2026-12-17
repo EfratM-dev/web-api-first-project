@@ -260,22 +260,6 @@
       "Microsoft.EntityFrameworkCore.Analyzers/10.0.15": {
         "type": "package"
       },
-      "Microsoft.EntityFrameworkCore.InMemory/10.0.15": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.EntityFrameworkCore": "10.0.15"
-        },
-        "compile": {
-          "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll": {
-            "related": ".xml"
-          }
-        }
-      },
       "Microsoft.EntityFrameworkCore.Relational/10.0.15": {
         "type": "package",
         "dependencies": {
@@ -801,6 +785,23 @@
         },
         "runtime": {
           "lib/net6.0/Moq.dll": {}
+        }
+      },
+      "Moq.EntityFrameworkCore/10.0.0.2": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "10.0.0",
+          "Moq": "4.20.70"
+        },
+        "compile": {
+          "lib/net10.0/Moq.EntityFrameworkCore.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Moq.EntityFrameworkCore.dll": {
+            "related": ".xml"
+          }
         }
       },
       "Newtonsoft.Json/13.0.3": {
@@ -1629,21 +1630,6 @@
         "microsoft.entityframeworkcore.analyzers.nuspec"
       ]
     },
-    "Microsoft.EntityFrameworkCore.InMemory/10.0.15": {
-      "sha512": "gUn1xV1AR+dum+f4unK4G48rkScxxt9TSkYsu6B2NWPCMJJjo0nMD64z9Xb5Cd7L+SVBtdrwaexao6PhS+704w==",
-      "type": "package",
-      "path": "microsoft.entityframeworkcore.inmemory/10.0.15",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "Icon.png",
-        "PACKAGE.md",
-        "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.dll",
-        "lib/net10.0/Microsoft.EntityFrameworkCore.InMemory.xml",
-        "microsoft.entityframeworkcore.inmemory.10.0.15.nupkg.sha512",
-        "microsoft.entityframeworkcore.inmemory.nuspec"
-      ]
-    },
     "Microsoft.EntityFrameworkCore.Relational/10.0.15": {
       "sha512": "8rEj7IN4+cW1fXkENqCsHeqDrty3izIvWIw6YlXA3sYLPpie1S1MMAWrF3/QjPSI9AWL3sXT6tQqBeNeX6QWEw==",
       "type": "package",
@@ -2407,6 +2393,21 @@
         "readme.md"
       ]
     },
+    "Moq.EntityFrameworkCore/10.0.0.2": {
+      "sha512": "22b81bx0aSTLYp/vwJSpBDTH9Kjo35If1XwGVUawdAnirTa2J0ABZIG0WvoekiMvW+5hKSpIpJLEoCykOVnyCw==",
+      "type": "package",
+      "path": "moq.entityframeworkcore/10.0.0.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "lib/net10.0/Moq.EntityFrameworkCore.dll",
+        "lib/net10.0/Moq.EntityFrameworkCore.xml",
+        "moq.entityframeworkcore.10.0.0.2.nupkg.sha512",
+        "moq.entityframeworkcore.nuspec"
+      ]
+    },
     "Newtonsoft.Json/13.0.3": {
       "sha512": "HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
       "type": "package",
@@ -2942,9 +2943,12 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.EntityFrameworkCore.InMemory >= 10.0.15",
+      "Entities >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 17.14.1",
       "Moq >= 4.21.0",
+      "Moq.EntityFrameworkCore >= 10.0.0.2",
+      "Repository >= 1.0.0",
+      "Services >= 1.0.0",
       "WebApi >= 1.0.0",
       "coverlet.collector >= 6.0.4",
       "xunit >= 2.9.3",
@@ -2985,6 +2989,15 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
+            "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj": {
+              "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Entities\\Entities.csproj"
+            },
+            "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj": {
+              "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Repository\\Repository.csproj"
+            },
+            "D:\\API\\אסתי בוחבוט ואפרת מדן\\Services\\Services.csproj": {
+              "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\Services\\Services.csproj"
+            },
             "D:\\API\\אסתי בוחבוט ואפרת מדן\\WebApi\\WebApi.csproj": {
               "projectPath": "D:\\API\\אסתי בוחבוט ואפרת מדן\\WebApi\\WebApi.csproj"
             }
@@ -3008,10 +3021,6 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.InMemory": {
-            "target": "Package",
-            "version": "[10.0.15, )"
-          },
           "Microsoft.NET.Test.Sdk": {
             "target": "Package",
             "version": "[17.14.1, )"
@@ -3019,6 +3028,10 @@
           "Moq": {
             "target": "Package",
             "version": "[4.21.0, )"
+          },
+          "Moq.EntityFrameworkCore": {
+            "target": "Package",
+            "version": "[10.0.0.2, )"
           },
           "coverlet.collector": {
             "target": "Package",

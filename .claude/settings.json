@@ -43,8 +43,27 @@
       "Bash(git push -f *)",
       "Bash(git reset --hard *)",
       "PowerShell(git push --force *)",
-      "PowerShell(git reset --hard *)"
+      "PowerShell(git reset --hard *)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./.env)",
+      "Bash(rm -rf *)",
+      "Bash(sudo *)"
+
     ]
   },
-  "enabledMcpjsonServers": ["dab"]
+  "enabledMcpjsonServers": ["dab"],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/protect-tests.sh\""
+          }
+        ]
+      }
+    ]
+  }
 }

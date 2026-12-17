@@ -10,7 +10,7 @@ namespace Repository
         {
                 this.dbContext = storeDBContext;
         }
-        public async Task<IEnumerable<Product>> Get(string? name, int? maxPrice, int? minPrice, string? description ,int?[] categoryIds)
+        public async Task<IEnumerable<Product>> Get(string? name, int? minPrice, int? maxPrice, string? description ,int?[] categoryIds)
         {
              return await dbContext.Products.Where(product =>
              (description == null ? (true) : (product.Description.Contains(description)))
@@ -29,7 +29,9 @@ namespace Repository
 
         public async Task<Product> GetById(int id)
         {
-            return await dbContext.Products.FindAsync(id);
+            return await dbContext.Products
+                .Include(product => product.Category)
+                .FirstOrDefaultAsync(product => product.Id == id);
         }
     }
 }
