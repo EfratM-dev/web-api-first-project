@@ -34,3 +34,4 @@ E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.dll
 E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\refint\DTOs.dll
 E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.pdb
 E:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\ref\DTOs.dll
+D:\API\אסתי בוחבוט ואפרת מדן\DTOs\obj\Debug\net10.0\DTOs.csproj.Up2Date
