@@ -1,5 +1,6 @@
 using Entities;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Logging.Abstractions;
 using Moq;
 using Repository;
 using Services;
@@ -17,7 +18,10 @@ namespace WebApi.Tests.ServiceTests.UnitTests
         {
             _fixture = fixture;
             _mockOrdersRepository = fixture.CreateMockOrdersRepository();
-            _ordersService = new OrdersService(_mockOrdersRepository.Object);
+            _ordersService = new OrdersService(
+                _mockOrdersRepository.Object,
+                fixture.CreateMockProductsRepository().Object,
+                NullLogger<OrdersService>.Instance);
         }
 
         // GetById
@@ -69,6 +73,33 @@ namespace WebApi.Tests.ServiceTests.UnitTests
 
             // Act & Assert
             await Assert.ThrowsAsync<DbUpdateException>(() => _ordersService.Post(newOrder));
+        }
+
+        // ValidateOrderSum
+
+        [Fact]
+        public async Task ValidateOrderSum_SumMatchesProductPrices_DoesNotThrow()
+        {
+            // Arrange: 2 x Milk (6) + 1 x Bread (12) = 24, the sum CreateOrder sets.
+            var order = TestFixture.CreateOrder(id: 0, _fixture.Miriam, (_fixture.Milk, 2), (_fixture.Bread, 1));
+
+            // Act
+            var exception = await Record.ExceptionAsync(() => _ordersService.ValidateOrderSum(order));
+
+            // Assert
+            Assert.Null(exception);
+        }
+
+        [Fact]
+        public async Task ValidateOrderSum_SumDoesNotMatchProductPrices_Throws()
+        {
+            // Arrange: the client sent a lower sum than the prices on the server add up to.
+            var order = TestFixture.CreateOrder(id: 0, _fixture.Miriam, (_fixture.Milk, 2), (_fixture.Bread, 1));
+            order.OrderSum = 1;
+
+            // Act & Assert
+            var exception = await Assert.ThrowsAsync<Exception>(() => _ordersService.ValidateOrderSum(order));
+            Assert.Equal("The order sum does not match to the data. try ordering again.", exception.Message);
         }
     }
 }

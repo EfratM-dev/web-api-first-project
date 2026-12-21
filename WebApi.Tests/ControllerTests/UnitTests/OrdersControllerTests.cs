@@ -22,10 +22,7 @@ namespace WebApi.Tests.ControllerTests.UnitTests
             _fixture = fixture;
             _mockOrdersService = fixture.CreateMockOrdersService();
             _mockMapper = new Mock<IMapper>();
-            _ordersController = new OrdersController(
-                _mockOrdersService.Object,
-                new Mock<IProductsService>().Object,
-                _mockMapper.Object);
+            _ordersController = new OrdersController(_mockOrdersService.Object, _mockMapper.Object);
         }
 
         private ToOrderDTO SetupMapToOrderDto(Order order)
@@ -91,15 +88,20 @@ namespace WebApi.Tests.ControllerTests.UnitTests
         }
 
         [Fact]
-        public async Task Post_ServiceFails_ExceptionIsNotCaught()
+        public async Task Post_ServiceFails_ReturnsBadRequestWithMessage()
         {
             // Arrange: e.g. the database rejects an order whose product does not exist.
-            // The controller does not catch it, so ASP.NET Core turns it into a 500 response.
             var (fromOrderDto, newOrder) = SetupNewOrderRequest();
-            _mockOrdersService.Setup(service => service.Post(newOrder)).ThrowsAsync(new DbUpdateException());
+            _mockOrdersService
+                .Setup(service => service.Post(newOrder))
+                .ThrowsAsync(new DbUpdateException("order could not be saved"));
 
-            // Act & Assert
-            await Assert.ThrowsAsync<DbUpdateException>(() => _ordersController.Post(fromOrderDto));
+            // Act
+            var result = await _ordersController.Post(fromOrderDto);
+
+            // Assert
+            var badRequestResult = Assert.IsType<BadRequestObjectResult>(result.Result);
+            Assert.Equal("order could not be saved", badRequestResult.Value);
         }
     }
 }

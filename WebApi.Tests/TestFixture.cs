@@ -135,6 +135,18 @@ namespace WebApi.Tests
         public static User CreateUser(int id = 0, string email = "new@example.com", string password = "password") =>
             new() { Id = id, FirstName = "Test", LastName = "User", Email = email, Password = password };
 
+        // A request record like the one RatingMiddleware builds; pass a longer path to break the column's max length (50).
+        public static Rating CreateRating(string path = "/api/Products") =>
+            new()
+            {
+                Host = "localhost:5000",
+                Method = "GET",
+                Path = path,
+                Referer = "http://localhost:5000/index.html",
+                UserAgent = "Mozilla/5.0",
+                RecordDate = new DateTime(2026, 12, 1, 10, 30, 0)
+            };
+
         // Controllers
 
         // Same value as "passwordStrength" in WebApi/appsettings.json.

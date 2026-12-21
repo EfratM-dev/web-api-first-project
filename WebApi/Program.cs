@@ -2,7 +2,7 @@ using Microsoft.EntityFrameworkCore;
 using NLog.Web;
 using Repository;
 using Services;
-using WebApi;
+using WebApi.Middlewares;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -37,9 +37,9 @@ if (app.Environment.IsDevelopment()||app.Environment.IsEnvironment("School")|| a
     });
 }
 
+app.UseErrorHandlingMiddleware();
 
 app.UseHttpsRedirection();
-
 
 app.UseAuthorization();
 

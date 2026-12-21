@@ -778,4 +778,16 @@ E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\DTOs.dll
 E:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\DTOs.pdb
 E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\rn9dbvcspw-{0}-vkfjbeh625-vkfjbeh625.gz
 E:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\zi27k0hpas-{0}-4em3y0j4nv-4em3y0j4nv.gz
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\bin\Debug\net10.0\WebApi.runtimeconfig.dev.json
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\scopedcss\scopedcss.cache
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\bgkpez00vh-{0}-rjdcloqhyr-rjdcloqhyr.gz
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\d5l146bfwv-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\wf596w4qu7-{0}-s4lgjzma9z-s4lgjzma9z.gz
+D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\compressed\lrnd1gjtep-{0}-qlbrnbpsk5-qlbrnbpsk5.gz
 D:\API\אסתי בוחבוט ואפרת מדן\WebApi\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
