@@ -26,7 +26,7 @@ namespace Services
             return await ordersRepository.Post(order);
         }
 
-        public async Task ValidateOrderSum(Order order)
+        public async Task<bool> IsValidateOrderSum(Order order)
         {
             decimal orderSum = 0;
 
@@ -37,8 +37,9 @@ namespace Services
             if (order.OrderSum != orderSum)
             {
                 logger.LogWarning("The order total received by the client does not match the amount calculated on the server.");
-                throw new Exception("The order sum does not match to the data. try ordering again.");
+                return false;
             }
+            return true;
         }
     }
 }

@@ -36,17 +36,18 @@ namespace WebApi.Controllers
         [HttpPost]
         public async Task<ActionResult<ToOrderDTO>> Post([FromBody] FromOrderDTO orderDTO)
         {
-            try
-            {
+            
                 Order order = mapper.Map<Order>(orderDTO);
-                await ordersService.ValidateOrderSum(order);
-                order = await ordersService.Post(order);
-                return CreatedAtAction(nameof(Get), new { Id = order.Id }, mapper.Map<ToOrderDTO>(order));
-            }
-            catch (Exception ex)
-            {
-                return BadRequest(ex.Message);
-            }
+                if(await ordersService.IsValidateOrderSum(order))
+                {
+                    order = await ordersService.Post(order);
+                    return CreatedAtAction(nameof(Get), new { Id = order.Id }, mapper.Map<ToOrderDTO>(order));
+                }
+                
+                return BadRequest("The order sum does not match to the data. try ordering again.");
+                
+           
+          
         }
 
     }

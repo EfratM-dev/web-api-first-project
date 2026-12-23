@@ -6,6 +6,6 @@ namespace Services
     {
         Task<Order> GetById(int id);
         Task<Order> Post(Order order);
-        Task ValidateOrderSum(Order order);
+        Task<bool> IsValidateOrderSum(Order order);
     }
 }

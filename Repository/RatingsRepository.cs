@@ -1,18 +1,42 @@
-﻿using Entities;
+﻿using System.Data;
+using Entities;
+using Microsoft.Data.SqlClient;
+using Microsoft.Extensions.Configuration;
 
 namespace Repository
 {
     public class RatingsRepository : IRatingsRepository
     {
-        storeDBContext _storeDBContext;
-        public RatingsRepository(storeDBContext storeDBContext)
+        IConfiguration configuration;
+        public RatingsRepository(IConfiguration configuration)
         {
-            _storeDBContext = storeDBContext;
+            this.configuration = configuration;
         }
         public async Task Insert(Rating rating)
         {
-            await _storeDBContext.AddAsync(rating);
-            await _storeDBContext.SaveChangesAsync();
+            string connectionString = configuration.GetConnectionString("myConnectionString");
+
+            string query = "INSERT INTO Ratings(host, method, path, referer, user_agent, record_date)" +
+                "VALUES (@host, @method, @path, @referer, @user_agent, @record_date)";
+
+            using (SqlConnection cn = new SqlConnection(connectionString))
+            using (SqlCommand cmd = new SqlCommand(query, cn))
+            {
+                // define parameters and their values
+                cmd.Parameters.Add("@host", SqlDbType.NVarChar, 50).Value = rating.Host;
+                cmd.Parameters.Add("@method", SqlDbType.NChar, 10).Value = rating.Method;
+                cmd.Parameters.Add("@path", SqlDbType.NVarChar, 50).Value = rating.Path;
+                cmd.Parameters.Add("@referer", SqlDbType.NVarChar, 100).Value = rating.Referer;
+                cmd.Parameters.Add("@user_agent", SqlDbType.NVarChar, -1).Value = rating.UserAgent;
+                cmd.Parameters.Add("@record_date", SqlDbType.DateTime).Value =  rating.RecordDate;
+
+
+                // open connection, execute INSERT, close connection
+                await cn.OpenAsync();
+                await cmd.ExecuteNonQueryAsync();
+                await cn.CloseAsync();
+
+            }
         }
     }
 }
